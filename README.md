@@ -168,4 +168,4 @@ Maintaining a library of technical resources and actively exploring:
 
 **Last Updated**: November 2024
 
-*This portfolio showcases anonymized versions of professional projects while respecting confidentiality agreements.*
+*This portfolio showcases anonymized versions of professional projects while respecting confidentiality agreements.*# github-portfolio
